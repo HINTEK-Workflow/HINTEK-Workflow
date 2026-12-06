@@ -14,7 +14,8 @@ Utvecklat i Sverige av HINTEK Power Solutions AB.
 
 [LinkedIn](https://www.linkedin.com/company/hintek-power-solutions-ab) ·
 [Instagram](https://www.instagram.com/hintekpowersolutions) ·
-[Facebook](https://www.facebook.com/profile.php?id=61575034111286)
+[Facebook](https://www.facebook.com/profile.php?id=61575034111286) ·
+[YouTube](https://www.youtube.com/@hintekse)
 
 ---
 
